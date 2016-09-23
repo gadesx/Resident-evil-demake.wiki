@@ -1,8 +1,8 @@
 ¡Bienvenido a Resident-evil-demake wiki!
 
 **Resident Evil Demake** es una versión estilo 8bits del primer **Resident Evil (Biohazard)**
-de **Capcom** hecha por afición y sin ningún animo lucrativo.
-Llevo años haciéndola en ***Rpg Maker 2003*** con el sistema de eventos, basado
+de **Capcom** hecha por afición y sin ningún animo de lucro.
+Llevo años haciéndolo en ***Rpg Maker 2003*** con el sistema de eventos, basado
 en el motor/engine Neotokyo para el sistema de disparos.
 
 El juego sigue en fase de desarrollo aunque está en un estado bastante completo.
